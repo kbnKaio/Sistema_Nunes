@@ -14,7 +14,7 @@ st.write("2. Cozinhar")
 st.write("3. Ouvir música e assistir séries")
 
 st.header("Minha imagem")
-st.image("foto.png", width=250)
+st.image("foto.jpeg", width=250)
 
 st.header("Interatividade")
 nome = st.text_input("Qual é o seu nome?")
